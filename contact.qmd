@@ -1,0 +1,21 @@
+---
+title: "Contact"
+---
+
+**Gal Mendelson**  
+Assistant Professor  
+Department of Industrial and Systems Engineering  
+NC State University
+
+Email: [galmendelson@ncsu.edu](mailto:galmendelson@ncsu.edu)
+
+Office: Add office location here  
+GitHub: [github.com/galmendelson](https://github.com/galmendelson)  
+Google Scholar: Add link here  
+LinkedIn: Add link here
+
+## CV
+
+Add your CV as `cv.pdf` in the main folder and link it here:
+
+[Download CV](cv.pdf)

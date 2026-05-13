@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Gal Mendelson"
+  site-url: "https://galmendelson.github.io"
+  description: "Personal academic website of Gal Mendelson"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: students.qmd
+        text: Students
+      - href: collaboration.qmd
+        text: Collaboration
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/galmendelson
+      - icon: envelope
+        href: mailto:galmendelson@ncsu.edu
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.css
+    toc: false
+    page-layout: full
+    smooth-scroll: true
+    link-external-newwindow: true

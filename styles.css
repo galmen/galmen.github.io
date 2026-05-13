@@ -1,0 +1,115 @@
+/* Custom styling for Gal Mendelson's academic website */
+
+:root {
+  --primary: #17324d;
+  --accent: #4f7cac;
+  --text: #1f2933;
+  --muted: #5f6b7a;
+  --card-bg: #ffffff;
+  --border: #e5e8ec;
+  --soft-bg: #f7f9fb;
+}
+
+body {
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f7f9fb 0%, #eef4fa 100%);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 3.5rem;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.hero h1 {
+  color: var(--primary);
+  font-size: 2.6rem;
+  line-height: 1.12;
+  max-width: 980px;
+}
+
+.hero p {
+  max-width: 900px;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-right: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white !important;
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--primary) !important;
+  border: 1px solid var(--border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.35rem;
+  box-shadow: 0 6px 20px rgba(20, 42, 67, 0.05);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--primary);
+  font-size: 1.2rem;
+}
+
+h1, h2, h3 {
+  color: var(--primary);
+}
+
+a {
+  color: var(--accent);
+}
+
+main.content {
+  max-width: 1080px;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

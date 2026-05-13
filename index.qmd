@@ -1,0 +1,49 @@
+---
+title: "Gal Mendelson"
+description: "Stochastic modeling, decision-making under uncertainty, and intelligent operational systems."
+---
+
+::: {.hero}
+# Stochastic Modeling, Decision-Making Under Uncertainty, and Intelligent Operational Systems
+
+I am an Assistant Professor in the Department of Industrial and Systems Engineering at NC State University. My research develops mathematical models, algorithms, and performance-analysis tools for complex systems operating under uncertainty, with applications in communication networks, AI infrastructure, energy systems, and defense logistics.
+
+[Research](research.qmd){.btn .btn-primary} [Publications](publications.qmd){.btn .btn-secondary} [Contact](contact.qmd){.btn .btn-secondary}
+:::
+
+## Research at a glance
+
+::: {.grid}
+::: {.card}
+### Stochastic Systems & Applied Probability
+
+I study stochastic models of complex operational systems, with emphasis on performance analysis, resource allocation, and decision-making under uncertainty.
+:::
+
+::: {.card}
+### AI Infrastructure & Randomized Algorithms
+
+I work on randomized transformations, compression, and resource-aware algorithms for modern AI and distributed computational systems.
+:::
+
+::: {.card}
+### Energy Systems & Operational Flexibility
+
+I am interested in stochastic modeling and control tools for energy systems, storage, microgrids, and prediction-driven operational decisions.
+:::
+
+::: {.card}
+### Defense, Logistics & Resilient Operations
+
+I study simulation-based and analytical models that support design tradeoffs in logistics, sustainment, availability, and operational resilience.
+:::
+:::
+
+## Research vision
+
+My research asks how complex systems should make decisions when information is partial, noisy, delayed, or expensive. I combine stochastic modeling, applied probability, simulation, and algorithmic design to understand system behavior and design better control policies.
+
+## News
+
+- **May 2026:** Website under construction.
+- Add selected updates here: papers, talks, grants, students, teaching, and seminars.

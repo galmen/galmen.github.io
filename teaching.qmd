@@ -1,0 +1,37 @@
+---
+title: "Teaching"
+---
+
+My teaching emphasizes modeling intuition, mathematical clarity, and the ability to translate stochastic models into operational insight.
+
+## Courses
+
+### ISE 362 — Stochastic Models in Industrial Engineering
+
+Undergraduate course on stochastic modeling for industrial and systems engineering.
+
+Topics include:
+
+- probability modeling;
+- discrete-time Markov chains;
+- continuous-time Markov chains;
+- long-run performance;
+- queueing models;
+- simulation and Monte Carlo methods.
+
+### ISE/OR 760 — Applied Stochastic Models
+
+Graduate course on stochastic models and their applications in operations research and industrial engineering.
+
+Topics include:
+
+- Markov chains;
+- continuous-time Markov chains;
+- queueing systems;
+- stochastic-process modeling;
+- simulation;
+- performance analysis.
+
+## Teaching philosophy
+
+I want students to understand not only how to solve stochastic models, but also how to recognize when a model is useful, what assumptions it encodes, and how its conclusions should inform decisions.

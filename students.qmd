@@ -1,0 +1,35 @@
+---
+title: "Students"
+---
+
+I am interested in working with students who are mathematically strong, intellectually curious, and motivated by real operational systems.
+
+## Possible project areas
+
+- stochastic modeling for energy systems;
+- AI infrastructure and compression;
+- queueing and load balancing;
+- robust decision-making under prediction errors;
+- simulation-based design for logistics and defense applications;
+- resource allocation in complex networks.
+
+## Useful background
+
+Strong applicants often have some combination of:
+
+- probability and stochastic processes;
+- optimization;
+- algorithms;
+- simulation;
+- Python or another scientific programming language;
+- interest in applied modeling and real systems.
+
+## How to reach out
+
+If you are interested in working with me, please send an email with:
+
+- a brief description of your background;
+- your research interests;
+- your CV or resume;
+- your transcript, if applicable;
+- a short explanation of why my research group may be a good fit.

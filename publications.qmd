@@ -1,0 +1,55 @@
+---
+title: "Publications"
+---
+
+This page is a curated list of papers and preprints. Each paper includes a short description of the main contribution.
+
+## Selected publications and preprints
+
+### Paper Title Goes Here
+
+**Gal Mendelson**, Coauthor Name, Coauthor Name.  
+*Journal or conference, year / working paper / under review.*
+
+One-sentence summary of what the paper does and why it matters.
+
+[PDF](#) · [arXiv](#) · [Code](#)
+
+---
+
+### Another Paper Title Goes Here
+
+**Gal Mendelson**, Coauthor Name.  
+*Journal or conference, year.*
+
+One-sentence summary of the contribution.
+
+[PDF](#)
+
+---
+
+## Working papers
+
+### Working Paper Title
+
+**Gal Mendelson**, Coauthor Name.  
+*Working paper.*
+
+Brief summary.
+
+---
+
+## Publication list template
+
+To add a paper, copy this block:
+
+```markdown
+### Title
+
+**Gal Mendelson**, Coauthor Name.  
+*Venue or status, year.*
+
+One-sentence summary.
+
+[PDF](link) · [arXiv](link) · [Code](link)
+```

@@ -1,0 +1,33 @@
+---
+title: "Collaboration, Speaking, and Applied Projects"
+---
+
+I am interested in collaborations with academic, industrial, and government partners on problems involving uncertainty, system performance, resource allocation, and operational decision-making.
+
+## Areas of interest
+
+### AI infrastructure and resource efficiency
+
+Modern AI systems raise operational questions around memory, computation, communication, and energy use. I am interested in modeling and improving these systems through stochastic analysis, randomized algorithms, and resource-aware design.
+
+### Energy systems and operational flexibility
+
+Energy systems increasingly rely on predictions, storage, and distributed decision-making. I am interested in models that quantify the value and risk of operational flexibility when forecasts are imperfect.
+
+### Logistics, sustainment, and defense operations
+
+I am interested in high-stakes operational systems where decisions must balance cost, availability, reliability, coverage, and resilience.
+
+### Simulation-based design tradeoffs
+
+Many real systems are too complex for a single closed-form model. I am interested in combining physical modeling, stochastic simulation, and analytical insight to support better design decisions.
+
+## Speaking topics
+
+Possible seminar, workshop, or executive-education topics include:
+
+- decision-making under uncertainty;
+- stochastic modeling for operational systems;
+- AI, energy, and infrastructure;
+- resource allocation and the risk of imperfect predictions;
+- simulation-based design and operational tradeoffs.

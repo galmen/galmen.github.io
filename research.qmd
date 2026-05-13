@@ -1,0 +1,63 @@
+---
+title: "Research"
+---
+
+My research lies at the intersection of applied probability, stochastic modeling, operations research, and algorithmic decision-making. I study how complex systems behave under uncertainty, and how to design policies that improve performance while using information and resources efficiently.
+
+## Research themes
+
+### Stochastic systems, queueing, and load balancing
+
+A central part of my work studies stochastic service systems and communication networks. I am interested in how local information, delayed information, or partial information can be used to design scalable and effective resource-allocation policies.
+
+Representative topics include:
+
+- load balancing in large-scale communication networks;
+- stochastic service systems and queueing models;
+- performance analysis of distributed decision rules;
+- resource allocation under limited or delayed information.
+
+### AI infrastructure, compression, and randomized algorithms
+
+Modern AI systems create new operational challenges around memory, computation, communication, and energy. I study randomized transformations and compression mechanisms that support scalable AI infrastructure.
+
+Representative topics include:
+
+- structured random rotations and Hadamard transforms;
+- compression for distributed and AI systems;
+- approximation guarantees for randomized algorithms;
+- resource-aware design for AI inference and training systems.
+
+### Energy systems and sustainable operations
+
+I am interested in using stochastic modeling and decision-making tools to support the clean-energy transition. A recurring theme is how systems should act when predictions are useful but imperfect.
+
+Representative topics include:
+
+- storage operation under forecast uncertainty;
+- microgrid control and distributed energy resources;
+- robust and prediction-aware operational policies;
+- operational flexibility and the cost of being wrong at scale.
+
+### Defense, logistics, and resilient operations
+
+I also work on operational models that support high-stakes design and planning decisions in defense and logistics settings. These problems often involve uncertainty, simulation, physical constraints, and tradeoffs among cost, coverage, availability, and resilience.
+
+Representative topics include:
+
+- sustainment and life-cycle logistics;
+- constellation design and coverage tradeoffs;
+- simulation-based design under uncertainty;
+- availability, affordability, and operational resilience.
+
+## Methods
+
+My work combines:
+
+- stochastic modeling;
+- applied probability;
+- queueing theory;
+- simulation;
+- optimization;
+- algorithmic analysis;
+- data-driven and prediction-driven decision-making.
